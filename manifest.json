@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.woogy7.vitals",
   "name": "Vitals",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Woogy7",
   "license": "MIT",
   "description": "A calm, tabbed system monitor: CPU, memory, disks, network, GPU, sensors and sortable processes in one Omarchy panel",
