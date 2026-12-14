@@ -480,7 +480,7 @@ Panel {
             + (root.confirmSignal === "KILL" ? "\nSIGKILL cannot be caught — unsaved work is lost." : "")
           : ""
         confirmText: root.signalVerbs[root.confirmSignal] || "Confirm"
-        background: Color.popups.background
+        background: root.foreground
         foreground: root.foreground
         fontFamily: root.fontFamily
         onCanceled: root.cancelSignal()
